@@ -225,3 +225,23 @@ footer{border-top:1px solid var(--line);background:var(--pale)}
   .question-collage .photo-link{aspect-ratio:auto}
   .gallery-scene .question-collage img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
 }
+
+/* Relationship workshop archive */
+.relationship-workshop{margin-top:3rem;padding-top:2.4rem;border-top:1px solid var(--line);scroll-margin-top:7rem}
+.relationship-workshop h3{font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.45}
+.relationship-intro{max-width:46rem;color:var(--muted);margin-top:.8rem}
+.relationship-photos{margin-top:1.4rem;display:grid;gap:1.4rem}
+.relationship-portraits,.relationship-scenes{display:grid;gap:1rem;align-items:start}
+.relationship-portraits{grid-template-columns:repeat(3,minmax(0,1fr))}
+.relationship-scenes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.relationship-portraits .photo-link{aspect-ratio:3/4}
+.relationship-scenes .photo-link{aspect-ratio:4/3}
+.relationship-photos img{height:100%;width:100%;object-fit:contain}
+@media(max-width:600px){
+.relationship-portraits,.relationship-scenes{grid-template-columns:1fr}
+.relationship-photos .photo-link{aspect-ratio:auto}
+.relationship-photos img{height:auto;max-height:36rem;object-fit:contain}
+.relationship-workshop{margin-top:2rem;padding-top:1.8rem}
+}
+
+@media(min-width:601px){.relationship-scenes{grid-template-columns:minmax(0,1.78fr) minmax(0,1fr)}.relationship-scenes figure:last-child .photo-link{aspect-ratio:3/4}}
