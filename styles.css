@@ -189,3 +189,23 @@ footer{border-top:1px solid var(--line);background:var(--pale)}
 @media(max-width:950px){.color-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.color-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.series-next .button{flex-shrink:0}}
 @media(max-width:400px){.color-grid{grid-template-columns:1fr}.hero .actions{gap:.6rem;margin-top:1rem}.hero .button{font-size:.88rem;padding:.65rem .8rem}}
+
+/* Real workshop photography */
+.archive-cover{display:flex;flex-direction:column;justify-content:center;background:#faf8f5;align-self:stretch;padding:clamp(.7rem,2vw,1rem)}
+.archive-cover .photo-link{display:block}
+.archive-cover .photo-link img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:4/3;object-fit:contain;border-radius:.7rem}
+.photo-caption{font-size:.88rem;color:var(--muted);line-height:1.6;padding:.8rem .3rem .25rem}
+.archive-gallery{margin-top:2.5rem}
+.archive-gallery h3{margin-bottom:1rem}
+.gallery-layout{display:grid;grid-template-columns:1.04fr 1fr;gap:1.2rem;align-items:start}
+.archive-gallery figure{margin:0;min-width:0}
+.photo-link{display:block;border-radius:.7rem;overflow:hidden}
+.archive-gallery .photo-link{background:#f8f7f3}
+.archive-gallery img{width:100%;height:auto;display:block;transition:transform .25s ease}
+.gallery-scene img{aspect-ratio:4/3;object-fit:cover}
+.gallery-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.gallery-details img{aspect-ratio:3/4;object-fit:cover}
+.archive-gallery figcaption{color:var(--muted);font-size:.88rem;line-height:1.6;margin-top:.45rem}
+@media(hover:hover){.photo-link:hover img{transform:scale(1.025)}}
+@media(max-width:720px){.gallery-layout{grid-template-columns:1fr}.archive-cover .photo-link img{aspect-ratio:4/3;max-height:none}}
+@media(prefers-reduced-motion:reduce){.archive-gallery img{transition:none}}
