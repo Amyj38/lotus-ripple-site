@@ -262,3 +262,5 @@ footer{border-top:1px solid var(--line);background:var(--pale)}
 @media(max-width:600px){.india-portraits img{height:auto;max-height:36rem}}
 
 @media(min-width:601px){.mongolia-gallery{grid-template-columns:minmax(0,1.778fr) repeat(2,minmax(0,1fr))}.mongolia-gallery figure:first-child .photo-link{aspect-ratio:4/3}}
+
+@media(min-width:601px){.july-details{grid-template-columns:minmax(0,1.78fr) minmax(0,1.78fr) minmax(0,1fr)}.july-details figure:nth-child(-n+2) .photo-link{aspect-ratio:4/3}}
