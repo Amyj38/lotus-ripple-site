@@ -245,3 +245,14 @@ footer{border-top:1px solid var(--line);background:var(--pale)}
 }
 
 @media(min-width:601px){.relationship-scenes{grid-template-columns:minmax(0,1.78fr) minmax(0,1fr)}.relationship-scenes figure:last-child .photo-link{aspect-ratio:3/4}}
+
+/* Inner exploration workshop photographs */
+.ifs-gallery{display:grid;gap:1.4rem;margin-top:1.4rem}
+.ifs-pair,.ifs-detail{display:grid;gap:1rem;align-items:start}
+.ifs-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ifs-detail{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ifs-pair .photo-link{aspect-ratio:4/3}
+.ifs-wide .photo-link{aspect-ratio:16/9}
+.ifs-detail .photo-link{aspect-ratio:3/4}
+.ifs-gallery img{width:100%;height:100%;object-fit:contain}
+@media(max-width:600px){.ifs-pair,.ifs-detail{grid-template-columns:1fr}.ifs-gallery .photo-link{aspect-ratio:auto}.ifs-gallery img{height:auto;max-height:36rem;object-fit:contain}}
