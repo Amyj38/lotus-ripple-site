@@ -260,3 +260,5 @@ footer{border-top:1px solid var(--line);background:var(--pale)}
 @media(min-width:601px){.india-portraits .photo-link{aspect-ratio:3/4}}
 .india-portraits img{width:100%;height:100%;object-fit:contain}
 @media(max-width:600px){.india-portraits img{height:auto;max-height:36rem}}
+
+@media(min-width:601px){.mongolia-gallery{grid-template-columns:minmax(0,1.778fr) repeat(2,minmax(0,1fr))}.mongolia-gallery figure:first-child .photo-link{aspect-ratio:4/3}}
